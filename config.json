@@ -1,0 +1,41 @@
+{
+    "empresa": {
+        "cnpj": "19368227000112",
+        "nome": "RGS ENGENHARIA S.A. - EM RECUPERACAO JUDICIAL"
+    },
+    "detran": {
+        "url_base": "https://pcsdetran.rs.gov.br",
+        "url_infracoes": "https://pcsdetran.rs.gov.br/empresas-vinculadas/lista-infracoes"
+    },
+    "certificado": {
+        "caminho": "",
+        "senha": "",
+        "comentario": "Não é necessário preencher - o login será feito manualmente com certificado A1"
+    },
+    "chrome": {
+        "driver_path": "",
+        "headless": false,
+        "download_path": "./downloads",
+        "comentario": "Deixe driver_path vazio para usar o chromedriver do PATH"
+    },
+    "excel": {
+        "output_path": "./relatorios",
+        "arquivo_padrao": "multas_detran_rs_{data}.xlsx"
+    },
+    "email": {
+        "ativo": false,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "remetente": "seu_email@gmail.com",
+        "senha": "sua_senha_de_app",
+        "destinatarios": [
+            "destinatario1@empresa.com",
+            "destinatario2@empresa.com"
+        ],
+        "comentario": "Configure email.ativo = true para ativar envio automático"
+    },
+    "log": {
+        "nivel": "INFO",
+        "arquivo": "detran_automation.log"
+    }
+}
